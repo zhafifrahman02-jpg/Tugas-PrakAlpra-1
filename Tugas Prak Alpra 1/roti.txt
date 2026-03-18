@@ -1,0 +1,5 @@
+1|cheesecake|25000|10
+2|brownies|15000|3
+3|applepie|18000|12
+4|bikaambon|32000|6
+5|rotio|12000|15
